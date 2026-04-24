@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story Visual Generator</title>
+  <link rel="icon" type="image/svg+xml" href="/frontend/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="layout">
+    <header class="hero">
+      <p class="eyebrow">RAG + Diffusion</p>
+      <h1>Story to Visual Generator</h1>
+      <p class="subtitle">Upload a story, highlight a passage, and generate scene images.</p>
+    </header>
+
+    <section class="panel">
+      <h2>1) Upload Book</h2>
+      <div id="upload-root"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>2) Select Story Text</h2>
+        <div class="controls">
+          <label for="styleSelect">Style</label>
+          <select id="styleSelect">
+            <option value="cinematic" selected>Cinematic</option>
+            <option value="realistic">Realistic</option>
+            <option value="anime">Anime</option>
+          </select>
+          <button id="visualizeBtn" type="button">Visualize Selection</button>
+        </div>
+      </div>
+      <div id="viewer-root"></div>
+    </section>
+
+    <section class="panel">
+      <h2>3) Generated Scenes</h2>
+      <div id="scenes-root"></div>
+    </section>
+
+    <p id="status" class="status muted">Waiting for upload...</p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
